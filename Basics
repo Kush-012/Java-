@@ -2,7 +2,7 @@ Java is both compile and runtime language
 
 Reason:
 java is both compile as well as run time.
-when Main.src is converted into Main.class by compiler
+when Main.java is converted into Main.class by compiler
 Main.class is converted to byte code by interpretor
 
 Java is pass by value
