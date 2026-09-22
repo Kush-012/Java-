@@ -34,3 +34,10 @@ detected at compile time
 inherits Exception class
 io exception
 eg: classNotFound, SQLException
+
+Difference between final,finalise and finally keyword
+final: can't be change in future
+finally: used after try catch block
+finalise: called by garbage collector, defined in Object class
+
+
