@@ -33,3 +33,4 @@ checked exceptions
 detected at compile time 
 inherits Exception class
 io exception
+eg: classNotFound, SQLException
